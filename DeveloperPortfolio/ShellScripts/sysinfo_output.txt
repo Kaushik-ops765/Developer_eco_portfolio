@@ -1,0 +1,14 @@
+===== Kaushik Shankar Hansdah | Roll No: 2601420032 | Fri Dec 4 21:40:25 IST 2026 =====
+
+CPU Model : AMD Ryzen 5 5625U with Radeon Graphics
+CPU Cores : 16
+
+Total Memory: 3.5Gi  Used Memory: 504Mi  
+
+--- Top 3 Processes (by CPU) ---
+    PID COMMAND         %CPU %MEM
+  14059 ps               400  0.1
+  14060 head             100  0.2
+      1 systemd          0.0  0.4
+
+Report generated successfully.

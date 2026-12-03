@@ -1,0 +1,63 @@
+===== ls -la ~ =====
+total 76
+drwxr-x--- 10 Kaushik Kaushik 4096 Dec  3 18:17 .
+drwxr-xr-x  3 root    root    4096 Nov 18 14:41 ..
+-rw-------  1 Kaushik Kaushik 5707 Dec  3 07:46 .bash_history
+-rw-r--r--  1 Kaushik Kaushik  220 Nov 18 14:41 .bash_logout
+-rw-r--r--  1 Kaushik Kaushik 3771 Nov 18 14:41 .bashrc
+drwxr-x---  4 Kaushik Kaushik 4096 Nov 18 14:42 .cache
+drwxr-x---  3 Kaushik Kaushik 4096 Nov 18 14:42 .config
+-rw-r--r--  1 Kaushik Kaushik   74 Dec  3 08:21 .gitconfig
+drwxr-xr-x  2 Kaushik Kaushik 4096 Nov 18 14:42 .landscape
+-rw-------  1 Kaushik Kaushik   20 Dec  3 18:17 .lesshst
+drwx------  3 Kaushik Kaushik 4096 Nov 18 14:47 .local
+-rw-r--r--  1 Kaushik Kaushik    0 Dec  3 04:30 .motd_shown
+-rw-r--r--  1 Kaushik Kaushik  807 Nov 18 14:41 .profile
+drwxr-xr-x 11 Kaushik Kaushik 4096 Dec  3 18:19 DeveloperPortfolio
+drwxr-xr-x  2 Kaushik Kaushik 4096 Dec  3 18:01 DeveloperPortfolio_Backups
+-rw-r--r--  1 Kaushik Kaushik 1366 Dec  3 17:50 api_summary.md
+-rwxr-xr-x  1 Kaushik Kaushik 1486 Dec  3 17:50 create_summary.sh
+drwxr-xr-x  4 Kaushik Kaushik 4096 Dec  3 08:29 cse103_lab
+drwx------  3 Kaushik Kaushik 4096 Dec  3 17:14 snap
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24564 15452 ?        Ss   07:31   0:13 /usr/lib/systemd/systemd --system --deserialize=8
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  07:31   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   07:31   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  07:31   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.5  50648 20076 ?        S<s  07:31   0:07 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.3  22416 14440 ?        Ss   07:31   0:01 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.3  34756 11944 ?        Ss   07:31   0:25 /usr/lib/systemd/systemd-udevd
+root         112  0.0  0.0   2888  1944 ?        Ss   07:31   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         113  0.0  0.0   4472  3076 ?        Ss   07:31   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         476G  262G  214G  56% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            1.8G  140K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  3.4M  1.8G   1% /init
+none            1.8G  572K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  100K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  100K  1.8G   1% /mnt/wslg/doc
+C:\             476G  262G  214G  56% /mnt/c
+tmpfs           1.8G     0  1.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           359M   12K  359M   1% /run/user/1000
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+snapfuse         67M   67M     0 100% /snap/core24/2307
+snapfuse        768K  768K     0 100% /snap/jq/26
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       563Mi       2.8Gi       4.3Mi       207Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
