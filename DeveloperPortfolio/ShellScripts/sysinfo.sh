@@ -2,7 +2,7 @@
 # Author: Kaushik Shankar Hansdah
 
 echo "=============================================="
-echo " Name: Kaushik Shankar Hansdah | Roll No: 2601420032 | Date: $(date)"
+echo " Name: Kaushik Shankar Hansdah | Roll No: 2601420032 | Date: 4 Dec 2026"
 echo "=============================================="
 
 echo "--- CPU ---"
