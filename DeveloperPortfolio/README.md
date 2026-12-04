@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-Beginner Developer Ecosystem Portfolio by **YOUR NAME** (Roll No: YOUR_ROLL_NO), YOUR UNIVERSITY.
+Beginner Developer Ecosystem Portfolio by **KAUSHIK SHANKAR HANSDAH** (Roll No: 2601420032), K.R. MANGALAM UNIVERSITY.
 It collects the work from all four labs of the semester.
 
 ## Sections
@@ -12,12 +12,7 @@ It collects the work from all four labs of the semester.
 | [Portfolio/](Portfolio/) | Resume, learning roadmap |
 | [Screenshots/](Screenshots/) | Proof screenshots for all sections |
 
-## Screenshots
-![Backup demo](Screenshots/backup_demo.png)
-![GitHub profile](Screenshots/github_profile.png)
-![LinkedIn profile](Screenshots/linkedin_profile.png)
-
 ## Links
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN
-- Live site: https://YOUR_USERNAME.github.io/DeveloperPortfolio
+- GitHub: https://github.com/Kaushik-ops765
+- LinkedIn: https://www.linkedin.com/in/kaushik-shankar-hansdah-18b211424/
+- Live site: https://kaushik-ops765.github.io/DeveloperPortfolio
