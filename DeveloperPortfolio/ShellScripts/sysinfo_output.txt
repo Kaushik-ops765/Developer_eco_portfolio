@@ -3,12 +3,12 @@
 CPU Model : AMD Ryzen 5 5625U with Radeon Graphics
 CPU Cores : 16
 
-Total Memory: 3.5Gi  Used Memory: 504Mi  
+Total Memory: 3.5Gi  Used Memory: 496Mi  
 
 --- Top 3 Processes (by CPU) ---
     PID COMMAND         %CPU %MEM
-  14059 ps               400  0.1
-  14060 head             100  0.2
-      1 systemd          0.0  0.4
+   2524 ps               200  0.1
+   2454 bash             0.1  0.1
+     89 systemd-udevd    0.1  0.3
 
 Report generated successfully.
